@@ -39,4 +39,4 @@ def weightedRandom():
 
 
 if __name__ == '__main__':
-    app.run(port=5289, debug=True)
+    app.run(port=5289)
