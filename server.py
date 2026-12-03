@@ -7,7 +7,7 @@ logging.getLogger('werkzeug').setLevel(logging.ERROR)
 app = Flask(__name__)
 
 
-@app.route('/random/weighted', methods=['GET'])
+@app.route('/random/weighted', methods=['POST'])
 def weightedRandom():
     data = request.get_json()
 
