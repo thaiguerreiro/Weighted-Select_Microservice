@@ -1,11 +1,13 @@
 from flask import Flask, request, jsonify
+import logging
 import random
 
 
+logging.getLogger('werkzeug').setLevel(logging.ERROR)
 app = Flask(__name__)
 
 
-@app.route('/random/weighted', methods=['POST'])
+@app.route('/random/weighted', methods=['GET'])
 def weightedRandom():
     data = request.get_json()
 
